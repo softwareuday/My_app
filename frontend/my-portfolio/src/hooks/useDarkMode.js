@@ -1,0 +1,10 @@
+import { useEffect, useState } from 'react';
+
+export function useDarkMode() {
+  const [theme, setTheme] = useState(localStorage.getItem('theme') || 'dark');
+  useEffect(() => {
+    document.documentElement.className = theme;
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+  return [theme, setTheme];
+}

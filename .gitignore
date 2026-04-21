@@ -1,0 +1,11 @@
+# Global ignores
+node_modules/
+.env
+.DS_Store
+
+# Frontend
+frontend/my-portfolio/node_modules/
+frontend/my-portfolio/dist/
+
+# Backend
+backend/target/

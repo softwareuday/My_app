@@ -1,0 +1,13 @@
+.like-button {
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.like-button:hover {
+  color: #ff6b6b;
+}

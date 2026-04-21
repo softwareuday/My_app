@@ -1,0 +1,15 @@
+.certifications-list {
+  list-style: none;
+  padding-left: 0;
+}
+.certifications-list li {
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+.certifications-list li::before {
+  content: '✓';
+  color: var(--accent);
+  position: absolute;
+  left: 0;
+}

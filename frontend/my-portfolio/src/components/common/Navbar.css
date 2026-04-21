@@ -1,0 +1,88 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+  z-index: 100;
+  padding: 0.8rem 0;
+}
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #3b82f6, #2563eb); /* Blue gradient */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+.navbar-links a {
+  color: var(--text-primary);
+  transition: color 0.2s;
+}
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #3b82f6; /* Blue on hover/active */
+}
+.navbar-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: color 0.2s;
+  z-index: 101;
+}
+.navbar-menu-btn.active {
+  color: #3b82f6; /* Blue when menu is open */
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .navbar-menu-btn {
+    display: block;
+  }
+  .navbar-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    max-width: 300px;
+    height: 100vh;
+    background: #1e3a8a; /* Solid dark blue background */
+    backdrop-filter: none; /* Remove blur for solid color */
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    transition: right 0.3s ease;
+    z-index: 100;
+    padding: 2rem;
+    border-left: 2px solid #3b82f6;
+  }
+  .navbar-links.open {
+    right: 0;
+  }
+  .navbar-links a {
+    font-size: 1.2rem;
+    color: white; /* White text on blue */
+  }
+  .navbar-links a:hover,
+  .navbar-links a.active {
+    color: #93c5fd; /* Light blue on hover */
+  }
+  /* Also make the close button (X) blue when active */
+  .navbar-menu-btn.active {
+    color: #3b82f6;
+  }
+}

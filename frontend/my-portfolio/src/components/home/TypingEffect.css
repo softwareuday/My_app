@@ -1,0 +1,18 @@
+.typing-effect {
+  font-size: 1.8rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #a855f7, #ec489a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 0.5rem 0;
+}
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

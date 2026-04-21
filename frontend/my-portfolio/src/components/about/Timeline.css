@@ -1,0 +1,39 @@
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.5rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+.timeline-year {
+  position: absolute;
+  left: -2rem;
+  top: 0;
+  font-weight: bold;
+  color: var(--accent);
+}
+.timeline-content {
+  background: var(--card-bg);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+.timeline-content h3 {
+  margin-bottom: 0.25rem;
+}
+.timeline-content p {
+  color: var(--text-secondary);
+}
+.timeline-content small {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Student Management System",
+    "slug": "student-management-system",
+    "description": "Developed RESTful APIs using ASP.NET Core Web API for managing student data. Applied Dependency Injection and layered architecture. Implemented CRUD operations using Entity Framework Core with SQL Server.",
+    "techStack": ["ASP.NET Core", "Entity Framework", "SQL Server", "REST API"],
+    "githubUrl": "https://github.com/softwareuday/student-management",
+    "demoUrl": "",
+    "imageUrl": "/images/project1.jpg",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Interview Management System",
+    "slug": "interview-management-system",
+    "description": "Reduced manual interview coordination effort by 30% by automating candidate scheduling and interviewer assignment workflows. Improved candidate-recruiter interaction efficiency with structured communication and real-time status visibility.",
+    "techStack": ["Java", "Spring Boot", "PostgreSQL", "REST API"],
+    "githubUrl": "https://github.com/softwareuday/interview-management",
+    "demoUrl": "",
+    "imageUrl": "/images/project2.jpg",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Plant Disease Detection - Backend Integration",
+    "slug": "plant-disease-detection",
+    "description": "Created a React-based user interface for uploading plant images and viewing prediction results. Integrated ML prediction APIs and displayed structured results dynamically on the UI.",
+    "techStack": ["React", "JavaScript", "REST API", "Machine Learning Integration"],
+    "githubUrl": "https://github.com/softwareuday/plant-disease-detection",
+    "demoUrl": "",
+    "imageUrl": "/images/project3.jpg",
+    "featured": false
+  }
+]

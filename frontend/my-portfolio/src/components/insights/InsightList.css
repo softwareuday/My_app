@@ -1,0 +1,8 @@
+.insight-list {
+  margin-top: 2rem;
+}
+.insight-list-empty {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 2rem;
+}

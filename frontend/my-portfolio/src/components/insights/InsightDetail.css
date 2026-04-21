@@ -1,0 +1,32 @@
+.insight-detail {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.insight-detail h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.insight-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+.insight-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+.insight-tags span {
+  background: rgba(168, 85, 247, 0.2);
+  color: #a855f7;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+}
+.insight-actions {
+  display: flex;
+  gap: 0.5rem;
+}

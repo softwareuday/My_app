@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding Spring Boot Auto-Configuration",
+    "slug": "spring-boot-auto-config",
+    "excerpt": "How Spring Boot automatically configures beans based on classpath dependencies.",
+    "contentMarkdown": "Spring Boot's auto-configuration is driven by `@Conditional` annotations...\n\n```java\n@Configuration\n@ConditionalOnClass(DataSource.class)\npublic class DataSourceAutoConfiguration {\n    // ...\n}\n```\n\nThis is a powerful feature that reduces boilerplate.",
+    "tags": ["Spring Boot", "Backend"],
+    "publishedAt": "2025-03-28",
+    "likes": 5,
+    "views": 23
+  },
+  {
+    "id": 2,
+    "title": "Containerizing a Spring Boot App with Docker",
+    "slug": "docker-spring-boot",
+    "excerpt": "Step-by-step guide to create a Dockerfile for a Spring Boot application.",
+    "contentMarkdown": "Create a `Dockerfile`:\n```dockerfile\nFROM openjdk:17-jdk-slim\nCOPY target/app.jar app.jar\nENTRYPOINT [\"java\", \"-jar\", \"/app.jar\"]\n```\n\nThen build and run:\n```bash\ndocker build -t myapp .\ndocker run -p 8080:8080 myapp\n```",
+    "tags": ["Docker", "Spring Boot", "DevOps"],
+    "publishedAt": "2025-03-27",
+    "likes": 3,
+    "views": 15
+  }
+]

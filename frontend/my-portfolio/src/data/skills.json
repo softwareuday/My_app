@@ -1,0 +1,8 @@
+{
+  "Languages": ["Java (Advanced)", "C (Basics)", "Python (Basics)", "SQL"],
+  "Backend Development": ["Spring Boot", "Hibernate", "JPA", "Microservices", "ASP.NET Core", "RESTful APIs"],
+  "Databases": ["MySQL", "SQL", "PostgreSQL"],
+  "Cloud Technologies": ["AWS S3", "EC2", "IAM", "CloudWatch"],
+  "Engineering Practices": ["JUnit", "Logging", "Exception Handling", "Debugging", "SDLC"],
+  "Development Practices": ["Agile Methodology", "Version Control", "CI/CD"]
+}

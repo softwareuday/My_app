@@ -1,0 +1,11 @@
+.download-button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  transition: background 0.2s;
+}
+.download-button:hover {
+  background: var(--accent-hover);
+}

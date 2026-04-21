@@ -1,0 +1,23 @@
+.resume-viewer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.resume-controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.resume-controls button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.resume-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

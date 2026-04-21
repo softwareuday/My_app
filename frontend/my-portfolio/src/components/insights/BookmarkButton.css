@@ -1,0 +1,10 @@
+.bookmark-button {
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.bookmark-button:hover {
+  color: #fbbf24;
+}

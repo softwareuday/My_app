@@ -1,0 +1,17 @@
+.about-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.about-intro {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+.about-section {
+  margin-bottom: 2rem;
+}
+.about-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
